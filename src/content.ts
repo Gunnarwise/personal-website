@@ -127,7 +127,7 @@ export const randomFacts = [
   "I recently started learning how to play the drums",
   "I can solve a rubix cube in 30 seconds",
   "I can juggle 3, 4, and almost 5 balls",
-  "I made it to high school swimming finals and placed 6th, 6th, 7th, and 12th in my four events",
+  "I made it to high school swimming state finals and placed 6th, 6th, 7th, and 12th in my four events",
   "I competed in the decathalon in track and field",
   "I built my own version of crossy road, you can play it on this website",
   "I got a second degree blackbelt in Taekwondo",
